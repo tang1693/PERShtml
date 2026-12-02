@@ -3,6 +3,120 @@
         <div style="font-weight: bold; color: gray;">Research Articles </div>
     </div>
     <h3 style="margin: 5px 0;">
+        <a href="https://doi.org/10.14358/PERS.25-00113R2" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #1b5faa;">
+            Perspective-Invariant Matching of Aerial–Terrestrial Images Based on Multi-Coplanar Geometry for Building Modeling
+        </a>
+    </h3>
+    <div style="font-style: italic;">Avaliable online: December 1, 2026</div>
+    <div>Authors: He, Haiqing; Chen, Longyu; Zhou, Fuyang; Yuan, Ye; Liu, Jiahao; Wang, Zhenda;</div>
+    <div>
+        Abstract:
+        <details>
+            <summary style="color: #1b5faa;">Read more...</summary>
+            Multi-view images captured from both aerial and terrestrial perspectives exhibit substantial variations in viewpoints, pronounced geometric distortions, and significant scale changes, posing considerable challenges for the integrated three-dimensional (3D) modeling of buildings within an aerial–terrestrial collaborative framework. To address these challenges, this paper introduces a perspective-invariant matching method for aerial–terrestrial images based on multi-coplanar geometry, specifically tailored for building modeling. The proposed method develops an innovative multi-perspective transformation model that iteratively extracts multiple coplanar geometric relationships from two-dimensional imagery using local matching correlations. Furthermore, it deduces the functional interrelations among these planes to construct a tailored multi-coplanar geometric model for local matching domains. Subsequently, the local imagery is segmented into subimages across various perspective spaces, and a deep matching graph neural network (GNN) is used to discern point and line structures within these images. By applying inverse perspective transformations, the corresponding lines and points within the coplanar spaces are accurately reprojected onto the original multi-view images. Ultimately, aerial triangulation is conducted using cross-platform corresponding features to achieve refined building modeling. Experimental results demonstrate that our method surpasses existing techniques in reconstructing more detailed 3D models of buildings. Notably, the accuracy of cross-platform image matching exceeds 99.27%, highlighting the effectiveness and robustness of our proposed method.
+        </details>
+    </div>
+</article>
+<article style="border-top: 1px solid #000; padding: 15px;">
+    <div style="display: flex; justify-content: space-between; align-items: center;">
+        <div style="font-weight: bold; color: gray;">Research Articles </div>
+    </div>
+    <h3 style="margin: 5px 0;">
+        <a href="https://doi.org/10.14358/PERS.25-00191R3" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #1b5faa;">
+            Enhanced Visual Relocalization: A Cross-Modal Scene Coordinate Regression Approach
+        </a>
+    </h3>
+    <div style="font-style: italic;">Avaliable online: December 1, 2026</div>
+    <div>Authors: Ma, Wei; Wang, Xinyu; Zhang, Yujie; Zhu, Chao; Dai, Hengming; Ge, Liang;</div>
+    <div>
+        Abstract:
+        <details>
+            <summary style="color: #1b5faa;">Read more...</summary>
+            Visual relocalization finds application across a multitude of domains. Within this realm, scene coordinate regression methods are particularly noteworthy, as they bypass traditional intermediate steps and directly estimate camera pose by regressing 2D–3D point correspondences. However, the model is limited to relying solely on reprojection constraints and is challenged with the task of implicitly triangulating points. Without the guidance of a ground-truth 3D point cloud, the model’s ability to achieve high positioning accuracy is compromised. In this study, we address the challenge by incorporating the concept of cross-modal feature detection loss into our network architecture. We introduce cross-modal feature detection-based scene coordinate regression network (CFDN), a novel network that integrates a randomization technique to blend image-derived features with corresponding pixel positions, camera intrinsics, and ground-truth poses. This integration effectively mitigates correlated gradients, thereby significantly enhancing the efficiency of the training process. The network culminates in a regression layer that maps 2D pixel coordinates to their corresponding 3D scene coordinates with high precision. Notably, we have engineered a novel cross-modal feature detection loss by introducing explicit 3D geometric constraints based on the idea of contrastive learning on top of the 2D reprojection loss to refine the accuracy of scene regression. Empirical results demonstrate that our method achieves state-of-the-art performance. Specifically, CFDN achieves a relocalization accuracy of 97.2% and 99.9% on the indoor 7Scenes and 12Scenes data sets, respectively. In the outdoor Cambridge landmarks data set, it reduces the average median pose error to 17 cm/0.2°, outperforming existing baselines while maintaining a compact model footprint without requiring 3D models or depth maps for supervision.
+        </details>
+    </div>
+</article>
+<article style="border-top: 1px solid #000; padding: 15px;">
+    <div style="display: flex; justify-content: space-between; align-items: center;">
+        <div style="font-weight: bold; color: gray;">Research Articles </div>
+    </div>
+    <h3 style="margin: 5px 0;">
+        <a href="https://doi.org/10.14358/PERS.26-00004R2" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #1b5faa;">
+            Reference-free Evaluation of Geometric–Textural Consistency for Photogrammetric Meshes
+        </a>
+    </h3>
+    <div style="font-style: italic;">Avaliable online: December 1, 2026</div>
+    <div>Authors: Wang, Wenxiang; Liu, Yihang; Zhou, Yang; Jiang, Yuying; Yang, Fan; Hu, Zhongwen;</div>
+    <div>
+        Abstract:
+        <details>
+            <summary style="color: #1b5faa;">Read more...</summary>
+            Photogrammetric mesh has emerged as a novel type of remote sensing data, finding wide application in diverse remote sensing scenarios, such as urban management, forestry monitoring, and agricultural surveillance. Semantic analysis of photogrammetric meshes serves as the foundation for numerous applications, in which the quality of triangular facets exerts a significant effect on the accuracy of face-wise mesh segmentation. Specifically, the inconsistency between geometric edges and textural edges often gives rise to faces with mixed semantic labels, which substantially undermines the reliability and precision of subsequent semantic analysis. Thus, the evaluation of such quality is essential for ensuring the high quality of photogrammetric meshes for semantic analysis. However, current mesh quality assessment methods predominantly focus solely on geometric and visual fidelity, lacking dedicated metrics for assessing the intrinsic consistency between geometric edges and textural boundaries. To address this limitation, we propose a reference-free approach for photogrammetric meshes based on assessing the consistency between geometric edges and texture-derived boundaries. The proposed approach projects 3D mesh faces onto the 2D texture space and compares their geometric edges with texture-derived object contours. We quantify this consistency using a novel buffer-zone–matching strategy combined with an area-weighted intersection over union (AIoU) metric. The experiments were carried on a multi-resolution data set and the public SUM Parts benchmark data set. The results indicate that the metric exhibits high sensitivity to quality variations across different levels of detail. Furthermore, a statistically significant correlation between AIoU and upper-bound semantic purity is observed, validating its reliability in reflecting intrinsic semantic segmentation potential. The proposed method also provides new insight into 3D reconstruction and mesh quality evaluation. The code is available at https://github.com/zwhoo/geometric-textural-consistency-evaluation
+        </details>
+    </div>
+</article>
+<article style="border-top: 1px solid #000; padding: 15px;">
+    <div style="display: flex; justify-content: space-between; align-items: center;">
+        <div style="font-weight: bold; color: gray;">Research Articles </div>
+    </div>
+    <h3 style="margin: 5px 0;">
+        <a href="https://doi.org/10.14358/PERS.25-00222R3" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #1b5faa;">
+            A Probabilistic Risk Field Model for Dynamic Obstacle Avoidance of Unmanned Aerial Vehicles under State Uncertainty
+        </a>
+    </h3>
+    <div style="font-style: italic;">Avaliable online: December 1, 2026</div>
+    <div>Authors: Zhong, Cheng; Long, Siqing; Zhang, Yunjie; Cai, Ming;</div>
+    <div>
+        Abstract:
+        <details>
+            <summary style="color: #1b5faa;">Read more...</summary>
+            Recent developments in urban air mobility (UAM) have intensified the demand for real-time risk assessment and dynamic obstacle avoidance technologies to ensure safe and flexible unmanned aerial vehicle (UAV) operations in complex low-altitude environments. However, UAM is still in its early stages of development. UAV operations largely rely on preflight static risk assessments and conflict-free trajectory planning and do not account for the effect of environmental disturbances during flight. Therefore, dynamic risk evaluation and obstacle avoidance methods are required to adapt to real-time changes in low-altitude environments and meet the safety demands of UAM operations. This study proposes a novel probabilistic risk field (PRF) for dynamic obstacle avoidance of low-altitude UAVs. Specifically, the model constructs a repulsive risk field based on the UAV’s physical attributes and motion states and incorporates a probabilistic position deviation model to model uncertainty during flight. This framework enables dynamic risk modeling under complex and uncertain low-altitude conditions. Simulation experiments under different conflict scenarios and uncertainty levels demonstrate that the proposed PRF method reduces the maximum collision risk by more than 50% compared to conventional risk field approaches. The PRF model provides a robust framework for uncertainty-aware dynamic obstacle avoidance and holds potential for broader applications in urban air mobility systems, reasonable flight planning, and low-altitude airspace management.
+        </details>
+    </div>
+</article>
+<article style="border-top: 1px solid #000; padding: 15px;">
+    <div style="display: flex; justify-content: space-between; align-items: center;">
+        <div style="font-weight: bold; color: gray;">Research Articles </div>
+    </div>
+    <h3 style="margin: 5px 0;">
+        <a href="https://doi.org/10.14358/PERS.25-00221R3" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #1b5faa;">
+            A Local–Global Feature Aggregation Method for Semantic Segmentation of Lidar Point Clouds in Railway Scenarios
+        </a>
+    </h3>
+    <div style="font-style: italic;">Avaliable online: December 1, 2026</div>
+    <div>Authors: Peng, Cheng; Zhang, Jiuyan; Gan, Jun; Li, Te; Yang, Juntao; Kang, Zhizhong;</div>
+    <div>
+        Abstract:
+        <details>
+            <summary style="color: #1b5faa;">Read more...</summary>
+            Railways serve as critical national infrastructures, and anomalies in key facilities can pose serious threats to transportation safety. Due to complex spatial structures and large-scale variations in railway point clouds, existing semantic segmentation methods struggle with multi-scale feature representation and semantic modeling. To address this issue, we propose a graph convolution–based point cloud semantic segmentation method. The network uses a multi-level feature aggregation framework in which dilated residual blocks facilitate adaptive feature fusion, and hierarchical downsampling progressively expands the receptive field to capture global structural information. Furthermore, a coordinate-guided graph convolution network is introduced to enhance local structural perception and encode topological relationships by constructing graphs from point coordinates and propagating features to model geometric relations and long-range dependencies. Together, these components achieve a unified multi-scale semantic representation for railway point clouds. With the WHU-Railway3D data set, our method achieved mean intersection over union scores of 72.40% and overall accuracy of 91.10% in the urban scenarios and mean intersection over union scores of 77.89% and overall accuracy of 95.50% in the rural scenarios, which shows state-of-the-art performance among current methods.
+        </details>
+    </div>
+</article>
+<article style="border-top: 1px solid #000; padding: 15px;">
+    <div style="display: flex; justify-content: space-between; align-items: center;">
+        <div style="font-weight: bold; color: gray;">Research Articles <span style="color: rgb(0, 191, 255);">Open Access</span></div>
+    </div>
+    <h3 style="margin: 5px 0;">
+        <a href="https://doi.org/10.14358/PERS.26-00042R2" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #1b5faa;">
+            VLGS-SLAM: Visual–Lidar Three-Dimensional Gaussian Splatting Simultaneous Localization and Mapping
+        </a>
+    </h3>
+    <div style="font-style: italic;">Avaliable online: December 1, 2026</div>
+    <div>Authors: Tu, Diantao; Ma, Wenjuan; Shen, Shuhan;</div>
+    <div>
+        Abstract:
+        <details>
+            <summary style="color: #1b5faa;">Read more...</summary>
+            Recent studies highlight the effectiveness of 3D Gaussian splatting (3DGS) in visual simultaneous localization and mapping (SLAM) systems, which work well indoors but struggle in large-scale outdoor environments. Typically, lidar data are used to address this issue; however, current multi-modal SLAM systems use 3DGS mainly for mapping, leaving its potential to enhance tracking unexplored. In this paper, we present VLGS-SLAM, a novel visual–lidar SLAM pipeline that leverages lidar data and 3DGS for both pose estimation and mapping. Our approach integrates lidar points as 3D Gaussian primitives, ensuring precise scene geometry and reducing pose estimation errors caused by floating Gaussians. To enhance tracking performance, we apply regularization to Gaussian scaling, which constrains the shape of each Gaussian ellipsoid. For loop closure, we combine image similarity with lidar cloud distance to effectively detect and close loops. Our experiments demonstrate that VLGS-SLAM achieves state-of-the-art accuracy in the 3DGS-based SLAM field, outperforming many traditional SLAM algorithms
+        </details>
+    </div>
+</article>
+<article style="border-top: 1px solid #000; padding: 15px;">
+    <div style="display: flex; justify-content: space-between; align-items: center;">
+        <div style="font-weight: bold; color: gray;">Research Articles </div>
+    </div>
+    <h3 style="margin: 5px 0;">
         <a href="https://doi.org/10.14358/PERS.26-00144R3" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #1b5faa;">
             Spatial Neural Network for Snow Water Equivalent Forecasting
         </a>
@@ -382,25 +496,6 @@ A Comprehensive Survey
 </article>
 <article style="border-top: 1px solid #000; padding: 15px;">
     <div style="display: flex; justify-content: space-between; align-items: center;">
-        <div style="font-weight: bold; color: gray;">Research Articles </div>
-    </div>
-    <h3 style="margin: 5px 0;">
-        <a href="https://doi.org/10.14358/PERS.26-00039R3" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #1b5faa;">
-            Robust Simultaneous Localization and Mapping in Non-Gaussian Environments Using Gaussian-Manifold–Projected Structure–Spectrum Regularized Cubature Kalman Filter
-        </a>
-    </h3>
-    <div style="font-style: italic;">Avaliable online: August 27, 2026</div>
-    <div>Authors: Xu, Hanghang; Li, Kemeng; Zhang, Hongli; Wang, Yinggang; Chen, Yijin</div>
-    <div>
-        Abstract:
-        <details>
-            <summary style="color: #1b5faa;">Read more...</summary>
-            To address the challenges of non-Gaussian process disturbances, observation contamination, and numerical degeneration of high-dimensional covariance matrices in outdoor large-scale mobile mapping and simultaneous localization and mapping (SLAM), this paper proposes a Gaussian-manifold–based structure–spectrum dual-domain regularized cubature Kalman filter, termed GM-SSDRCKF-SLAM. From an information-geometric perspective, the local approximation of the non-Gaussian posterior is formulated as a Kullback–Leibler divergence minimizing projection onto a statistical manifold. On this basis, a geometrically consistent recursive estimation framework is established by combining the tangent-space pose error modeling on the planar pose manifold. In the prediction stage, Student’s t–based local Gaussianization and L-curve–guided truncated singular value stabilization are introduced to mitigate the effects of heavy-tailed process noise and covariance spectral degeneration. In the observation stage, the Akaike Information Criterion and Bayesian Information Criterion–guided adaptive feature-landmark selection together with Student’s t robust weighting is used to jointly suppress abnormal measurements, weakly informative features, and redundant state expansion. Comparative experiments under multiple non-Gaussian noise settings are conducted on both a classical simulation environment and the Victoria Park real data set. Under severe observation contamination, GM-SSDRCKF reduces position root mean square error (RMSE) by 86.2% and 52.1% and orientation RMSE by 90.3% and 72.7%, relative to CKF-SLAM and Student’s t CKF-SLAM, respectively. Under coupled non-Gaussian disturbances, the corresponding reductions are 81.7% and 49.3% in position RMSE and 88.5% and 72.7% in orientation RMSE. In the real-world Victoria Park experiments, additional comparisons with invariant EKF-SLAM and robust GraphSLAM further demonstrate the advantage of the proposed method. Averaged over two real-data cases, GM-SSDRCKF reduces position RMSE by 85.3%, 68.2%, 70.1%, and 47.0% relative to CKF-SLAM, Student’s t CKF-SLAM, invariant EKF-SLAM, and robust GraphSLAM, respectively. The proposed method also yields shorter localization-error tails, more consistent normalized average estimation error squared behavior, and more stable covariance spectra. These results demonstrate that reliable SLAM in complex non-Gaussian environments requires the coordinated treatment of posterior approximation, geometric consistency, state-structure regulation, and covariance spectral stabilization.
-        </details>
-    </div>
-</article>
-<article style="border-top: 1px solid #000; padding: 15px;">
-    <div style="display: flex; justify-content: space-between; align-items: center;">
         <div style="font-weight: bold; color: gray;">Research Articles <span style="color: rgb(0, 191, 255);">Open Access</span></div>
     </div>
     <h3 style="margin: 5px 0;">
@@ -420,20 +515,20 @@ A Comprehensive Survey
 </article>
 <article style="border-top: 1px solid #000; padding: 15px;">
     <div style="display: flex; justify-content: space-between; align-items: center;">
-        <div style="font-weight: bold; color: gray;">Research Articles <span style="color: rgb(0, 191, 255);">Open Access</span></div>
+        <div style="font-weight: bold; color: gray;">Research Articles </div>
     </div>
     <h3 style="margin: 5px 0;">
-        <a href="https://doi.org/10.14358/PERS.26-00042R2" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #1b5faa;">
-            VLGS-SLAM: Visual–Lidar Three-Dimensional Gaussian Splatting Simultaneous Localization and Mapping
+        <a href="https://doi.org/10.14358/PERS.26-00039R3" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #1b5faa;">
+            Robust Simultaneous Localization and Mapping in Non-Gaussian Environments Using Gaussian-Manifold–Projected Structure–Spectrum Regularized Cubature Kalman Filter
         </a>
     </h3>
     <div style="font-style: italic;">Avaliable online: August 27, 2026</div>
-    <div>Authors: Tu, Diantao; Ma, Wenjuan; Shen, Shuhan;</div>
+    <div>Authors: Xu, Hanghang; Li, Kemeng; Zhang, Hongli; Wang, Yinggang; Chen, Yijin</div>
     <div>
         Abstract:
         <details>
             <summary style="color: #1b5faa;">Read more...</summary>
-            Recent studies highlight the effectiveness of 3D Gaussian splatting (3DGS) in visual simultaneous localization and mapping (SLAM) systems, which work well indoors but struggle in large-scale outdoor environments. Typically, lidar data are used to address this issue; however, current multi-modal SLAM systems use 3DGS mainly for mapping, leaving its potential to enhance tracking unexplored. In this paper, we present VLGS-SLAM, a novel visual–lidar SLAM pipeline that leverages lidar data and 3DGS for both pose estimation and mapping. Our approach integrates lidar points as 3D Gaussian primitives, ensuring precise scene geometry and reducing pose estimation errors caused by floating Gaussians. To enhance tracking performance, we apply regularization to Gaussian scaling, which constrains the shape of each Gaussian ellipsoid. For loop closure, we combine image similarity with lidar cloud distance to effectively detect and close loops. Our experiments demonstrate that VLGS-SLAM achieves state-of-the-art accuracy in the 3DGS-based SLAM field, outperforming many traditional SLAM algorithms
+            To address the challenges of non-Gaussian process disturbances, observation contamination, and numerical degeneration of high-dimensional covariance matrices in outdoor large-scale mobile mapping and simultaneous localization and mapping (SLAM), this paper proposes a Gaussian-manifold–based structure–spectrum dual-domain regularized cubature Kalman filter, termed GM-SSDRCKF-SLAM. From an information-geometric perspective, the local approximation of the non-Gaussian posterior is formulated as a Kullback–Leibler divergence minimizing projection onto a statistical manifold. On this basis, a geometrically consistent recursive estimation framework is established by combining the tangent-space pose error modeling on the planar pose manifold. In the prediction stage, Student’s t–based local Gaussianization and L-curve–guided truncated singular value stabilization are introduced to mitigate the effects of heavy-tailed process noise and covariance spectral degeneration. In the observation stage, the Akaike Information Criterion and Bayesian Information Criterion–guided adaptive feature-landmark selection together with Student’s t robust weighting is used to jointly suppress abnormal measurements, weakly informative features, and redundant state expansion. Comparative experiments under multiple non-Gaussian noise settings are conducted on both a classical simulation environment and the Victoria Park real data set. Under severe observation contamination, GM-SSDRCKF reduces position root mean square error (RMSE) by 86.2% and 52.1% and orientation RMSE by 90.3% and 72.7%, relative to CKF-SLAM and Student’s t CKF-SLAM, respectively. Under coupled non-Gaussian disturbances, the corresponding reductions are 81.7% and 49.3% in position RMSE and 88.5% and 72.7% in orientation RMSE. In the real-world Victoria Park experiments, additional comparisons with invariant EKF-SLAM and robust GraphSLAM further demonstrate the advantage of the proposed method. Averaged over two real-data cases, GM-SSDRCKF reduces position RMSE by 85.3%, 68.2%, 70.1%, and 47.0% relative to CKF-SLAM, Student’s t CKF-SLAM, invariant EKF-SLAM, and robust GraphSLAM, respectively. The proposed method also yields shorter localization-error tails, more consistent normalized average estimation error squared behavior, and more stable covariance spectra. These results demonstrate that reliable SLAM in complex non-Gaussian environments requires the coordinated treatment of posterior approximation, geometric consistency, state-structure regulation, and covariance spectral stabilization.
         </details>
     </div>
 </article>
@@ -632,25 +727,6 @@ A Comprehensive Survey
         <div style="font-weight: bold; color: gray;">Research Articles </div>
     </div>
     <h3 style="margin: 5px 0;">
-        <a href="https://doi.org/10.14358/PERS.26-00034R2" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #1b5faa;">
-            Multi-Modal Remote Sensing Image Registration: A Comprehensive Review, Challenges, and Prospects
-        </a>
-    </h3>
-    <div style="font-style: italic;">Avaliable online: July 16, 2026</div>
-    <div>Authors: Han, Zhiqiang; Ye, Yuanxin; Wu, Qiuyun; Chen, Jinhao; Zhu, Bai; Hao, Siyuan;</div>
-    <div>
-        Abstract:
-        <details>
-            <summary style="color: #1b5faa;">Read more...</summary>
-            Multi-modal remote sensing image registration is a crucial prerequisite for the collaborative processing and downstream application of remote sensing data, such as image fusion, change detection, and target recognition. However, significant variations in radiometry, geometry, scale, viewpoint, and time often exist between multi-modal images. These differences, driven by varying sensor geometries, physical radiation mechanisms, imaging platforms, and environmental disturbances, pose severe challenges to achieving high-precision, robust registration. This paper systematically reviews the progress of mainstream multi-modal remote sensing image registration methods. Based on their registration pipelines, existing approaches are categorized into three main types: region-based, feature-based, and deep learning–based methods. We detail the core principles, representative algorithms, advantages, and limitations of each category. Additionally, we summarize publicly available multi-modal image data sets in the remote sensing domain, analyzing their specific characteristics and applicable scenarios. Finally, we highlight current bottlenecks in high-precision registration research and outline future development trends. This review aims to provide a comprehensive reference and valuable insights for researchers in related fields.
-        </details>
-    </div>
-</article>
-<article style="border-top: 1px solid #000; padding: 15px;">
-    <div style="display: flex; justify-content: space-between; align-items: center;">
-        <div style="font-weight: bold; color: gray;">Research Articles </div>
-    </div>
-    <h3 style="margin: 5px 0;">
         <a href="https://doi.org/10.14358/PERS.25-00106R3" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #1b5faa;">
             DepthCNet: Advancing Coral Health Status Identification through Multi-Modal Semantic Segmentation using Underwater Imagery
         </a>
@@ -662,6 +738,25 @@ A Comprehensive Survey
         <details>
             <summary style="color: #1b5faa;">Read more...</summary>
             Coral reefs are highly diverse and dynamic ecosystems that necessitate accurate assessment through timely understanding of their growth rates and health status in the face of global warming. This study introduces an innovative multi-modal deep learning network called DepthCNet, specifically designed to tackle the challenge of coral health assessment. By using pixel-level semantic segmentation and incorporating data inputs such as orthophotos and depth images, this network enables the identification and classification of the health status of corals (live, dead, and bleached) in underwater seabed images at the millimeter scale. In our study, we conducted performance and generalization experiments to evaluate the effectiveness of DepthCNet in comparison to alternative state-of-the-art (SOTA) network structures with potential for coral segmentation transferred from other domains. Our DepthCNet achieved an mean intersection over union (mIoU) of 65.3% in the coral segmentation task, with a notable 24.2% intersection over union (IoU) for bleached corals, representing a 5.9% improvement over other SOTA methods.
+        </details>
+    </div>
+</article>
+<article style="border-top: 1px solid #000; padding: 15px;">
+    <div style="display: flex; justify-content: space-between; align-items: center;">
+        <div style="font-weight: bold; color: gray;">Research Articles </div>
+    </div>
+    <h3 style="margin: 5px 0;">
+        <a href="https://doi.org/10.14358/PERS.26-00034R2" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #1b5faa;">
+            Multi-Modal Remote Sensing Image Registration: A Comprehensive Review, Challenges, and Prospects
+        </a>
+    </h3>
+    <div style="font-style: italic;">Avaliable online: July 16, 2026</div>
+    <div>Authors: Han, Zhiqiang; Ye, Yuanxin; Wu, Qiuyun; Chen, Jinhao; Zhu, Bai; Hao, Siyuan;</div>
+    <div>
+        Abstract:
+        <details>
+            <summary style="color: #1b5faa;">Read more...</summary>
+            Multi-modal remote sensing image registration is a crucial prerequisite for the collaborative processing and downstream application of remote sensing data, such as image fusion, change detection, and target recognition. However, significant variations in radiometry, geometry, scale, viewpoint, and time often exist between multi-modal images. These differences, driven by varying sensor geometries, physical radiation mechanisms, imaging platforms, and environmental disturbances, pose severe challenges to achieving high-precision, robust registration. This paper systematically reviews the progress of mainstream multi-modal remote sensing image registration methods. Based on their registration pipelines, existing approaches are categorized into three main types: region-based, feature-based, and deep learning–based methods. We detail the core principles, representative algorithms, advantages, and limitations of each category. Additionally, we summarize publicly available multi-modal image data sets in the remote sensing domain, analyzing their specific characteristics and applicable scenarios. Finally, we highlight current bottlenecks in high-precision registration research and outline future development trends. This review aims to provide a comprehensive reference and valuable insights for researchers in related fields.
         </details>
     </div>
 </article>
@@ -705,25 +800,6 @@ A Comprehensive Survey
 </article>
 <article style="border-top: 1px solid #000; padding: 15px;">
     <div style="display: flex; justify-content: space-between; align-items: center;">
-        <div style="font-weight: bold; color: gray;">Research Articles </div>
-    </div>
-    <h3 style="margin: 5px 0;">
-        <a href="https://doi.org/10.14358/PERS.25-00221R3" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #1b5faa;">
-            A Local–Global Feature Aggregation Method for Semantic Segmentation of Lidar Point Clouds in Railway Scenarios
-        </a>
-    </h3>
-    <div style="font-style: italic;">Avaliable online: May 27, 2026</div>
-    <div>Authors: Peng, Cheng; Zhang, Jiuyan; Gan, Jun; Li, Te; Yang, Juntao; Kang, Zhizhong;</div>
-    <div>
-        Abstract:
-        <details>
-            <summary style="color: #1b5faa;">Read more...</summary>
-            Railways serve as critical national infrastructures, and anomalies in key facilities can pose serious threats to transportation safety. Due to complex spatial structures and large-scale variations in railway point clouds, existing semantic segmentation methods struggle with multi-scale feature representation and semantic modeling. To address this issue, we propose a graph convolution–based point cloud semantic segmentation method. The network uses a multi-level feature aggregation framework in which dilated residual blocks facilitate adaptive feature fusion, and hierarchical downsampling progressively expands the receptive field to capture global structural information. Furthermore, a coordinate-guided graph convolution network is introduced to enhance local structural perception and encode topological relationships by constructing graphs from point coordinates and propagating features to model geometric relations and long-range dependencies. Together, these components achieve a unified multi-scale semantic representation for railway point clouds. With the WHU-Railway3D data set, our method achieved mean intersection over union scores of 72.40% and overall accuracy of 91.10% in the urban scenarios and mean intersection over union scores of 77.89% and overall accuracy of 95.50% in the rural scenarios, which shows state-of-the-art performance among current methods.
-        </details>
-    </div>
-</article>
-<article style="border-top: 1px solid #000; padding: 15px;">
-    <div style="display: flex; justify-content: space-between; align-items: center;">
         <div style="font-weight: bold; color: gray;">Research Articles <span style="color: rgb(0, 191, 255);">Open Access</span></div>
     </div>
     <h3 style="margin: 5px 0;">
@@ -738,25 +814,6 @@ A Comprehensive Survey
         <details>
             <summary style="color: #1b5faa;">Read more...</summary>
             Urban green infrastructure plays a critical role in enhancing ecological resilience and reducing infrastructure vulnerability in metropolitan settings. However, achieving scalable, high-resolution monitoring of urban green infrastructure remains a persistent challenge due to visual occlusion, structural complexity, and the cost or inaccessibility of conventional three-dimensional remote sensing technologies. This study introduces a novel, low-cost, and reproducible framework for near real-time, object-level structural assessment and geo-location of roadside vegetation and infrastructure using commonly available but underused dashboard camera (i.e., dashcam) video data. A pipeline was developed that combines monocular depth estimation, supervised calibration of a monocular depth proxy, and geometric triangulation to generate accurate spatial and structural data from continuous street-level video streams acquired from vehicle-mounted dashcams. Depth outputs were treated as a relative proxy and calibrated via a gradient-boosted regression model to metric camera-to-object distance, particularly for distant objects. The depth correction model achieved strong predictive performance (R2 = 0.92, mean absolute error = 0.31 on transformed scale), significantly reducing bias beyond 15 m. Further, object locations were estimated using global positioning system–based triangulation, whereas object heights were calculated using pinhole camera geometry. This method was evaluated under varying conditions of camera placement and vehicle speed. The configuration involving interior-mounted cameras and low-speed travel yielded the highest accuracy, with mean geo-location error of 2.83 m (interquartile range = 2.64 m) and mean absolute error in height estimation of 2.09 m for trees and 0.88 m for poles. This approach complements conventional overhead remote sensing methods, such as lidar and stereo imaging by enabling low-cost, frequent object-level monitoring of vegetation risks and infrastructure exposure for utility and urban planners, whereas broader transferability across locations, camera models, and environmental conditions require further multi-site evaluation.
-        </details>
-    </div>
-</article>
-<article style="border-top: 1px solid #000; padding: 15px;">
-    <div style="display: flex; justify-content: space-between; align-items: center;">
-        <div style="font-weight: bold; color: gray;">Research Articles </div>
-    </div>
-    <h3 style="margin: 5px 0;">
-        <a href="https://doi.org/10.14358/PERS.25-00222R3" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #1b5faa;">
-            A Probabilistic Risk Field Model for Dynamic Obstacle Avoidance of Unmanned Aerial Vehicles under State Uncertainty
-        </a>
-    </h3>
-    <div style="font-style: italic;">Avaliable online: May 7, 2026</div>
-    <div>Authors: Zhong, Cheng; Long, Siqing; Zhang, Yunjie; Cai, Ming;</div>
-    <div>
-        Abstract:
-        <details>
-            <summary style="color: #1b5faa;">Read more...</summary>
-            Recent developments in urban air mobility (UAM) have intensified the demand for real-time risk assessment and dynamic obstacle avoidance technologies to ensure safe and flexible unmanned aerial vehicle (UAV) operations in complex low-altitude environments. However, UAM is still in its early stages of development. UAV operations largely rely on preflight static risk assessments and conflict-free trajectory planning and do not account for the effect of environmental disturbances during flight. Therefore, dynamic risk evaluation and obstacle avoidance methods are required to adapt to real-time changes in low-altitude environments and meet the safety demands of UAM operations. This study proposes a novel probabilistic risk field (PRF) for dynamic obstacle avoidance of low-altitude UAVs. Specifically, the model constructs a repulsive risk field based on the UAV’s physical attributes and motion states and incorporates a probabilistic position deviation model to model uncertainty during flight. This framework enables dynamic risk modeling under complex and uncertain low-altitude conditions. Simulation experiments under different conflict scenarios and uncertainty levels demonstrate that the proposed PRF method reduces the maximum collision risk by more than 50% compared to conventional risk field approaches. The PRF model provides a robust framework for uncertainty-aware dynamic obstacle avoidance and holds potential for broader applications in urban air mobility systems, reasonable flight planning, and low-altitude airspace management.
         </details>
     </div>
 </article>
@@ -800,25 +857,6 @@ A Comprehensive Survey
 </article>
 <article style="border-top: 1px solid #000; padding: 15px;">
     <div style="display: flex; justify-content: space-between; align-items: center;">
-        <div style="font-weight: bold; color: gray;">Research Articles </div>
-    </div>
-    <h3 style="margin: 5px 0;">
-        <a href="https://doi.org/10.14358/PERS.26-00004R2" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #1b5faa;">
-            Reference-free Evaluation of Geometric–Textural Consistency for Photogrammetric Meshes
-        </a>
-    </h3>
-    <div style="font-style: italic;">Avaliable online: April 22, 2026</div>
-    <div>Authors: Wang, Wenxiang; Liu, Yihang; Zhou, Yang; Jiang, Yuying; Yang, Fan; Hu, Zhongwen;</div>
-    <div>
-        Abstract:
-        <details>
-            <summary style="color: #1b5faa;">Read more...</summary>
-            Photogrammetric mesh has emerged as a novel type of remote sensing data, finding wide application in diverse remote sensing scenarios, such as urban management, forestry monitoring, and agricultural surveillance. Semantic analysis of photogrammetric meshes serves as the foundation for numerous applications, in which the quality of triangular facets exerts a significant effect on the accuracy of face-wise mesh segmentation. Specifically, the inconsistency between geometric edges and textural edges often gives rise to faces with mixed semantic labels, which substantially undermines the reliability and precision of subsequent semantic analysis. Thus, the evaluation of such quality is essential for ensuring the high quality of photogrammetric meshes for semantic analysis. However, current mesh quality assessment methods predominantly focus solely on geometric and visual fidelity, lacking dedicated metrics for assessing the intrinsic consistency between geometric edges and textural boundaries. To address this limitation, we propose a reference-free approach for photogrammetric meshes based on assessing the consistency between geometric edges and texture-derived boundaries. The proposed approach projects 3D mesh faces onto the 2D texture space and compares their geometric edges with texture-derived object contours. We quantify this consistency using a novel buffer-zone–matching strategy combined with an area-weighted intersection over union (AIoU) metric. The experiments were carried on a multi-resolution data set and the public SUM Parts benchmark data set. The results indicate that the metric exhibits high sensitivity to quality variations across different levels of detail. Furthermore, a statistically significant correlation between AIoU and upper-bound semantic purity is observed, validating its reliability in reflecting intrinsic semantic segmentation potential. The proposed method also provides new insight into 3D reconstruction and mesh quality evaluation. The code is available at https://github.com/zwhoo/geometric-textural-consistency-evaluation
-        </details>
-    </div>
-</article>
-<article style="border-top: 1px solid #000; padding: 15px;">
-    <div style="display: flex; justify-content: space-between; align-items: center;">
         <div style="font-weight: bold; color: gray;">Research Articles <span style="color: rgb(0, 191, 255);">Open Access</span></div>
     </div>
     <h3 style="margin: 5px 0;">
@@ -833,44 +871,6 @@ A Comprehensive Survey
         <details>
             <summary style="color: #1b5faa;">Read more...</summary>
             Deep learning plays a central role in remote sensing scene understanding, making interpretability essential for analyzing and trusting model decisions. Feature contribution analysis is a key interpretability tool, yet existing methods often rely on artificial feature conflicts or feature suppression, which are easily confounded by strong semantic correlations in remote sensing imagery. (In particular, the fixed overhead viewing geometry tightly couples object shape with semantic category, which biases feature contribution estimation and misleads the interpretation of intrinsic model preferences, thus obscuring the genuine feature utilization patterns of models.) To address these limitations, we propose a systematic feature contribution analysis framework that integrates multi-modal feature decoupling with dynamic contribution aggregation. By disentangling shape, texture, and spectrum representations and progressively aggregating them, the proposed method enables unbiased quantification of feature contributions. The framework supports cross-architecture and cross–data set analysis. Extensive experiments reveal clear architectural- and data set–dependent feature preference patterns: convolutional neural networks exhibit an inherent texture bias across remote sensing tasks, while Vision Transformers realize balanced integration of shape, texture, and spectrum in object-level classification and shift to spectral feature dominance in scene-level land cover classification. We further find that the feature preference of remote sensing deep learning models is jointly determined by network inductive biases and data set characteristics rather than a single architectural attribute, offering new insights into remote sensing deep learning models.
-        </details>
-    </div>
-</article>
-<article style="border-top: 1px solid #000; padding: 15px;">
-    <div style="display: flex; justify-content: space-between; align-items: center;">
-        <div style="font-weight: bold; color: gray;">Research Articles </div>
-    </div>
-    <h3 style="margin: 5px 0;">
-        <a href="https://doi.org/10.14358/PERS.25-00191R3" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #1b5faa;">
-            Enhanced Visual Relocalization: A Cross-Modal Scene Coordinate Regression Approach
-        </a>
-    </h3>
-    <div style="font-style: italic;">Avaliable online: March 26, 2026</div>
-    <div>Authors: Ma, Wei; Wang, Xinyu; Zhang, Yujie; Zhu, Chao; Dai, Hengming; Ge, Liang;</div>
-    <div>
-        Abstract:
-        <details>
-            <summary style="color: #1b5faa;">Read more...</summary>
-            Visual relocalization finds application across a multitude of domains. Within this realm, scene coordinate regression methods are particularly noteworthy, as they bypass traditional intermediate steps and directly estimate camera pose by regressing 2D–3D point correspondences. However, the model is limited to relying solely on reprojection constraints and is challenged with the task of implicitly triangulating points. Without the guidance of a ground-truth 3D point cloud, the model’s ability to achieve high positioning accuracy is compromised. In this study, we address the challenge by incorporating the concept of cross-modal feature detection loss into our network architecture. We introduce cross-modal feature detection-based scene coordinate regression network (CFDN), a novel network that integrates a randomization technique to blend image-derived features with corresponding pixel positions, camera intrinsics, and ground-truth poses. This integration effectively mitigates correlated gradients, thereby significantly enhancing the efficiency of the training process. The network culminates in a regression layer that maps 2D pixel coordinates to their corresponding 3D scene coordinates with high precision. Notably, we have engineered a novel cross-modal feature detection loss by introducing explicit 3D geometric constraints based on the idea of contrastive learning on top of the 2D reprojection loss to refine the accuracy of scene regression. Empirical results demonstrate that our method achieves state-of-the-art performance. Specifically, CFDN achieves a relocalization accuracy of 97.2% and 99.9% on the indoor 7Scenes and 12Scenes data sets, respectively. In the outdoor Cambridge landmarks data set, it reduces the average median pose error to 17 cm/0.2°, outperforming existing baselines while maintaining a compact model footprint without requiring 3D models or depth maps for supervision.
-        </details>
-    </div>
-</article>
-<article style="border-top: 1px solid #000; padding: 15px;">
-    <div style="display: flex; justify-content: space-between; align-items: center;">
-        <div style="font-weight: bold; color: gray;">Research Articles </div>
-    </div>
-    <h3 style="margin: 5px 0;">
-        <a href="https://doi.org/10.14358/PERS.25-00113R2" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #1b5faa;">
-            Perspective-Invariant Matching of Aerial–Terrestrial Images Based on Multi-Coplanar Geometry for Building Modeling
-        </a>
-    </h3>
-    <div style="font-style: italic;">Avaliable online: March 5, 2026</div>
-    <div>Authors: He, Haiqing; Chen, Longyu; Zhou, Fuyang; Yuan, Ye; Liu, Jiahao; Wang, Zhenda;</div>
-    <div>
-        Abstract:
-        <details>
-            <summary style="color: #1b5faa;">Read more...</summary>
-            Multi-view images captured from both aerial and terrestrial perspectives exhibit substantial variations in viewpoints, pronounced geometric distortions, and significant scale changes, posing considerable challenges for the integrated three-dimensional (3D) modeling of buildings within an aerial–terrestrial collaborative framework. To address these challenges, this paper introduces a perspective-invariant matching method for aerial–terrestrial images based on multi-coplanar geometry, specifically tailored for building modeling. The proposed method develops an innovative multi-perspective transformation model that iteratively extracts multiple coplanar geometric relationships from two-dimensional imagery using local matching correlations. Furthermore, it deduces the functional interrelations among these planes to construct a tailored multi-coplanar geometric model for local matching domains. Subsequently, the local imagery is segmented into subimages across various perspective spaces, and a deep matching graph neural network (GNN) is used to discern point and line structures within these images. By applying inverse perspective transformations, the corresponding lines and points within the coplanar spaces are accurately reprojected onto the original multi-view images. Ultimately, aerial triangulation is conducted using cross-platform corresponding features to achieve refined building modeling. Experimental results demonstrate that our method surpasses existing techniques in reconstructing more detailed 3D models of buildings. Notably, the accuracy of cross-platform image matching exceeds 99.27%, highlighting the effectiveness and robustness of our proposed method.
         </details>
     </div>
 </article>
